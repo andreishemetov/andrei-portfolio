@@ -13,14 +13,14 @@
     "deploy-content": "node --env-file=.env scripts/deploy-content.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "@astrojs/vercel": "^11.0.10",
-    "@notionhq/client": "^5.26.0",
-    "astro": "^7.3.3"
+    "@astrojs/sitemap": "^3.7.8",
+    "@astrojs/vercel": "^12.0.2",
+    "@notionhq/client": "^5.35.2",
+    "astro": "^7.5.2"
   },
   "devDependencies": {
-    "prettier": "^3.9.8",
-    "prettier-plugin-astro": "^1.0.1",
-    "typescript": "^7.0.2"
+    "prettier": "^3.10.3",
+    "prettier-plugin-astro": "^1.1.2",
+    "typescript": "^7.1.2"
   }
 }
